@@ -23,9 +23,9 @@ I'm a **B.Tech CSE student at IIIT Una** and an **AI/ML Intern** who builds inte
 
 - 🥈 **Silver Medal**: 2nd highest CGPA in my batch
 - 🧠 Building **RAG systems**, **speech AI** and **time-series forecasting** apps
-- 🏢 Previously: **AI/ML Intern at Vrittify AI** (multilingual RAG for SCERT textbooks)
-- 🦀 Ported Python's `natsort` to **Rust** with PyO3 bindings, published on **PyPI** as `r2dnsort`
-- 💬 Ask me about **RAG, FastAPI, model deployment, HuggingFace Spaces, Rust + Python interop**
+- 🏢 Currently/recently: **AI/ML Intern at Vrittify AI** (multilingual RAG for SCERT textbooks)
+- 🎨 Built an **image inpainting model** and a **zero-shot voice cloning system**
+- 💬 Ask me about **RAG, FastAPI, model deployment, HuggingFace Spaces, speech AI**
 - ⚡ Fun fact: a project isn't done for me until it runs live, not just in a notebook
 
 ---
@@ -90,7 +90,6 @@ CNN classifier built on **MobileNetV2** with two-phase fine-tuning on a ~44k ima
 <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white" alt="SQL" />
 
 **GenAI & RAG**
@@ -137,7 +136,7 @@ CNN classifier built on **MobileNetV2** with two-phase fine-tuning on a ~44k ima
 
 ## 🎯 Interests
 
-`RAG & LLM Apps` · `Speech & Audio AI` · `Computer Vision` · `Time-Series Forecasting` · `Model Deployment` · `Systems Programming` · `Competitive Programming`
+`RAG & LLM Apps` · `Speech & Audio AI` · `Computer Vision` · `Time-Series Forecasting` · `Model Deployment` · `Competitive Programming`
 
 ---
 
